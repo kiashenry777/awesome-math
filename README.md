@@ -526,6 +526,7 @@ Suggest resources or report corrections in the [Suggestions and corrections disc
 * [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) - A free textbook with slides, exercises, code, and course material by Stephen Boyd and Lieven Vandenberghe.
 * [Nonlinear Optimization](https://ocw.mit.edu/courses/6-7220j-nonlinear-optimization-spring-2025/) - Free graduate MIT course covering analytical and computational methods for unconstrained and constrained optimization.
 * [CVXPY](https://www.cvxpy.org/) - Open-source Python modeling language for convex, geometric, quasiconvex, and related optimization problems.
+* [FacetEx](https://github.com/Facetex/facetex) - Open-source exact-rational C11/GMP optimization engine (LP, QP, SOCP, SDP, SOS) with independent SHA-256 rational proof certificates.
 
 ### Control Theory
 
